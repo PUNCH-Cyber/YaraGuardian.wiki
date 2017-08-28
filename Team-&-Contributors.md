@@ -2,5 +2,5 @@
 Lead Developer: Adam Trask<br>
 
 # Special thanks to our contributors
-John Lankau
+John Lankau<br>
 Marcus LaFerrera
