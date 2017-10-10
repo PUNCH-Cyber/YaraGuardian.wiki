@@ -1,3 +1,8 @@
+# Version 1.2.0
+- Multiple logic error fixes
+- Added extended options for Upload Directory management command
+- Updated plyara parsing to support blank strings
+
 # Version 1.1.4
 - Clean up codebase
 - Make message feedback visuals timeout
