@@ -2,7 +2,8 @@
 - Multiple logic error fixes
 - Added extended options for Upload Directory management command
 - Updated plyara parsing to support blank strings
-- Docker deployment updates
+- Updated Docker deployment files
+- Extended configurable settings/options
 
 # Version 1.1.4
 - Clean up codebase
