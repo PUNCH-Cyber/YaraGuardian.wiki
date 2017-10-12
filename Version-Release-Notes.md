@@ -1,3 +1,6 @@
+# Version 1.2.1
+- datetime based filtering query params are now more flexible
+
 # Version 1.2.0
 - Multiple logic error fixes
 - Added extended options for Upload Directory management command
