@@ -1,3 +1,6 @@
+# Version 1.3.0
+- Added ability for group owners to specify member submission default status
+
 # Version 1.2.1
 - datetime based filtering query params are now more flexible
 
