@@ -1,3 +1,6 @@
+# Version 1.4.0
+- Code cleanup for plyara that is incompatible with previous versions of YaraGuardian... please ensure that the version of plyara being used is the one packaged.
+
 # Version 1.3.0
 - Added ability for group owners to specify member submission default status
 
