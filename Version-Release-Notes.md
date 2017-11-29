@@ -1,3 +1,10 @@
+# Version 1.5.0
+- Multiple bug fixes:
+   + Single rule submission API endpoint 
+   + YaraRule serializer
+   + Group Permissions
+- Added more tests
+
 # Version 1.4.0
 - Code cleanup for plyara that is incompatible with previous versions of YaraGuardian... please ensure that the version of plyara being used is the one packaged.
 
