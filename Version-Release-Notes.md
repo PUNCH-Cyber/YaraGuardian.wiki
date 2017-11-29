@@ -1,7 +1,7 @@
 # Version 1.5.0
 - Multiple bug fixes:
    + Single rule submission API endpoint 
-   + YaraRule serializer
+   + YaraRule serializer update and create methods
    + Group Permissions
 - Added more tests
 
