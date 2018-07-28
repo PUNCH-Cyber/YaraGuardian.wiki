@@ -1,3 +1,7 @@
+# Version 1.6.0
+- Migrated to community maintained plyara library instead of maintaining own
+- Updated package dependencies
+
 # Version 1.5.0
 - Multiple bug fixes:
    + Single rule submission API endpoint 
